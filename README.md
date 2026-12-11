@@ -1,4 +1,4 @@
-<img width="350" height="350" alt="a8942265-702e-4444-9629-b4a231a17ab2" src="https://github.com/user-attachments/assets/666040d4-d051-4c8d-9951-9190469ab050" />
+<img width="500" height="350" alt="a8942265-702e-4444-9629-b4a231a17ab2" src="https://github.com/user-attachments/assets/666040d4-d051-4c8d-9951-9190469ab050" />
 # E-Ticaret Mobil Uygulaması
 
 Bu proje React Native ve Expo kullanılarak geliştirilmiş bir e-ticaret mobil uygulamasıdır. Backend Node.js ve Express ile geliştirilmiş olup Supabase PostgreSQL veritabanı kullanmaktadır.
