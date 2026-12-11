@@ -1,11 +1,5 @@
-<div>
 
 
-  <img width="500" height="350" alt="a8942265-702e-4444-9629-b4a231a17ab2" src="https://github.com/user-attachments/assets/9a89a3dc-0346-4754-bbf6-f9d22891828a" />
-<img width="500" height="350" alt="96b5efc4-6171-4393-9493-41192958f47f" src="https://github.com/user-attachments/assets/357ade6b-47d4-4754-877f-97e6edac9027" />
-<img width="500" height="350" alt="musteri" src="https://github.com/user-attachments/assets/2970fc69-1dd5-4718-9475-513666fcb558" />
-
-</div>
 # E-Ticaret Mobil Uygulaması
 ![Uploading musteri.png…]()
 
