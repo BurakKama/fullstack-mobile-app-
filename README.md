@@ -1,7 +1,6 @@
 
 
 # E-Ticaret Mobil Uygulaması
-![Uploading musteri.png…]()
 
 Bu proje React Native ve Expo kullanılarak geliştirilmiş bir e-ticaret mobil uygulamasıdır. Backend Node.js ve Express ile geliştirilmiş olup Supabase PostgreSQL veritabanı kullanmaktadır.
 
