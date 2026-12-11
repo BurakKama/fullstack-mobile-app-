@@ -1,9 +1,9 @@
 <div>
-  <img width="500" height="350" alt="a8942265-702e-4444-9629-b4a231a17ab2" src="https://github.com/user-attachments/assets/666040d4-d051-4c8d-9951-9190469ab050" />
+  <img width="500" height="<img width="2164" height="938" alt="musteri" src="https://github.com/user-attachments/assets/5f10514c-1008-4034-ad34-24c3f0760869" />" alt="a8942265-702e-4444-9629-b4a231a17ab2" src="https://github.com/user-attachments/assets/666040d4-d051-4c8d-9951-9190469ab050" />
 <img width="500" height="500" alt="96b5efc4-6171-4393-9493-41192958f47f" src="https://github.com/user-attachments/assets/eb502860-730d-4865-bdae-e62efb97a673" />
-
 </div>
 # E-Ticaret Mobil Uygulaması
+![Uploading musteri.png…]()
 
 Bu proje React Native ve Expo kullanılarak geliştirilmiş bir e-ticaret mobil uygulamasıdır. Backend Node.js ve Express ile geliştirilmiş olup Supabase PostgreSQL veritabanı kullanmaktadır.
 
