@@ -5,8 +5,8 @@
 Bu proje React Native ve Expo kullanılarak geliştirilmiş bir e-ticaret mobil uygulamasıdır. Backend Node.js ve Express ile geliştirilmiş olup Supabase PostgreSQL veritabanı kullanmaktadır.
 
 <div>
+   <img width="850" height="450" alt="2" src="https://github.com/user-attachments/assets/bdfb35f8-a7fc-4dfe-835e-34d96d170110" />
   <img width="700" height="450" alt="1" src="https://github.com/user-attachments/assets/8d9dde41-2ef6-4cb7-a488-af6b8a9eac7c" />
-  <img width="700" height="500" alt="2" src="https://github.com/user-attachments/assets/bdfb35f8-a7fc-4dfe-835e-34d96d170110" />
 </div>
 
 ## 🌟 **YENİ: Veritabanı Verilerinizi Paylaşın**
